@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <title>LAN-LOK: score-table</title>
+  <rect x="0" y="0" width="640" height="480" fill="#000000"/>
+  <text x="0" y="13" font-family="monospace" font-size="16" fill="#00aaaa"> #  name      max   |---games---| mean   #  name      max   |---games---| mean</text>
+  <text x="0" y="29" font-family="monospace" font-size="16" fill="#00aaaa">         score  #   won  lost score               score  #   won  lost score</text>
+  <text x="72" y="413" font-family="monospace" font-size="16" fill="#00aa00">Current champion player is </text>
+  <text x="280" y="413" font-family="monospace" font-size="16" fill="#ff5555">(name)</text>
+  <text x="328" y="413" font-family="monospace" font-size="16" fill="#00aa00">, with a mean score of</text>
+  <text x="504" y="413" font-family="monospace" font-size="16" fill="#ff55ff">---</text>
+  <rect x="0" y="0" width="640" height="1" fill="#ffff55"/>
+  <rect x="0" y="460" width="640" height="1" fill="#ffff55"/>
+  <rect x="0" y="1" width="1" height="459" fill="#ffff55"/>
+  <rect x="639" y="1" width="1" height="459" fill="#ffff55"/>
+  <rect x="320" y="0" width="1" height="393" fill="#ffff55"/>
+  <rect x="2" y="392" width="636" height="1" fill="#55ffff"/>
+  <rect x="2" y="420" width="636" height="1" fill="#55ffff"/>
+  <rect x="2" y="393" width="1" height="27" fill="#55ffff"/>
+  <rect x="637" y="393" width="1" height="27" fill="#55ffff"/>
+  <rect x="0" y="40" width="641" height="1" fill="#ffff55"/>
+  <rect x="2" y="422" width="636" height="1" fill="#ffff55"/>
+  <rect x="2" y="458" width="636" height="1" fill="#ffff55"/>
+  <rect x="2" y="423" width="1" height="35" fill="#ffff55"/>
+  <rect x="637" y="423" width="1" height="35" fill="#ffff55"/>
+</svg>

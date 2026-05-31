@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="270" viewBox="75 145 490 270">
+  <title>LAN-LOK: victory-diagram</title>
+  <rect x="75" y="145" width="490" height="270" fill="#000000"/>
+  <rect x="50" y="150" width="541" height="251" fill="#00aaaa"/>
+  <circle cx="299" cy="338" r="3.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="285" cy="329" r="5.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="267" cy="316" r="8.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <line x1="80" y1="290" x2="110" y2="170" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="110" y1="170" x2="140" y2="290" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <rect x="95" y="230" width="31" height="1" fill="#000000"/>
+  <rect x="150" y="170" width="46" height="1" fill="#000000"/>
+  <rect x="150" y="290" width="46" height="1" fill="#000000"/>
+  <rect x="150" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="195" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="150" y="230" width="46" height="1" fill="#000000"/>
+  <rect x="150" y="231" width="1" height="51" fill="#00aaaa"/>
+  <rect x="195" y="179" width="1" height="51" fill="#00aaaa"/>
+  <rect x="210" y="170" width="46" height="1" fill="#000000"/>
+  <rect x="210" y="290" width="46" height="1" fill="#000000"/>
+  <rect x="210" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="255" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="210" y="230" width="46" height="1" fill="#000000"/>
+  <rect x="210" y="231" width="1" height="51" fill="#00aaaa"/>
+  <rect x="255" y="179" width="1" height="51" fill="#00aaaa"/>
+  <rect x="270" y="170" width="46" height="1" fill="#000000"/>
+  <rect x="270" y="290" width="46" height="1" fill="#000000"/>
+  <rect x="270" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="315" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="270" y="240" width="46" height="1" fill="#000000"/>
+  <rect x="271" y="290" width="44" height="1" fill="#00aaaa"/>
+  <rect x="271" y="170" width="44" height="1" fill="#00aaaa"/>
+  <rect x="330" y="170" width="46" height="1" fill="#000000"/>
+  <rect x="330" y="290" width="46" height="1" fill="#000000"/>
+  <rect x="330" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="375" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="390" y="170" width="1" height="121" fill="#000000"/>
+  <rect x="390" y="290" width="46" height="1" fill="#000000"/>
+  <rect x="435" y="280" width="1" height="11" fill="#000000"/>
+  <rect x="455" y="170" width="46" height="1" fill="#000000"/>
+  <rect x="455" y="290" width="46" height="1" fill="#000000"/>
+  <rect x="455" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="500" y="171" width="1" height="119" fill="#000000"/>
+  <rect x="455" y="230" width="46" height="1" fill="#000000"/>
+  <rect x="500" y="171" width="1" height="119" fill="#00aaaa"/>
+  <rect x="527" y="170" width="1" height="106" fill="#000000"/>
+  <rect x="526" y="288" width="3" height="1" fill="#000000"/>
+  <rect x="526" y="290" width="3" height="1" fill="#000000"/>
+  <rect x="526" y="289" width="1" height="1" fill="#000000"/>
+  <rect x="528" y="289" width="1" height="1" fill="#000000"/>
+  <rect x="550" y="170" width="1" height="106" fill="#000000"/>
+  <rect x="549" y="288" width="3" height="1" fill="#000000"/>
+  <rect x="549" y="290" width="3" height="1" fill="#000000"/>
+  <rect x="549" y="289" width="1" height="1" fill="#000000"/>
+  <rect x="551" y="289" width="1" height="1" fill="#000000"/>
+</svg>

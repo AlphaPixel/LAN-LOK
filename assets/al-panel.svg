@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="411" height="116" viewBox="10 235 411 116">
+  <title>LAN-LOK: al-panel</title>
+  <rect x="10" y="235" width="411" height="116" fill="#00aaaa"/>
+  <rect x="10" y="235" width="411" height="116" fill="#000000"/>
+  <rect x="12" y="237" width="407" height="1" fill="#ffff55"/>
+  <rect x="12" y="348" width="407" height="1" fill="#ffff55"/>
+  <rect x="12" y="238" width="1" height="110" fill="#ffff55"/>
+  <rect x="418" y="238" width="1" height="110" fill="#ffff55"/>
+  <rect x="25" y="258" width="61" height="66" fill="#00aaaa"/>
+  <circle cx="55" cy="293" r="20.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <rect x="36" y="293" width="39" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="292" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="294" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="291" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="295" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="290" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="296" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="289" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="297" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="288" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="37" y="298" width="37" height="1" fill="#aaaaaa"/>
+  <rect x="38" y="287" width="35" height="1" fill="#aaaaaa"/>
+  <rect x="38" y="299" width="35" height="1" fill="#aaaaaa"/>
+  <rect x="38" y="286" width="35" height="1" fill="#aaaaaa"/>
+  <rect x="38" y="300" width="35" height="1" fill="#aaaaaa"/>
+  <rect x="39" y="285" width="33" height="1" fill="#aaaaaa"/>
+  <rect x="39" y="301" width="33" height="1" fill="#aaaaaa"/>
+  <rect x="39" y="284" width="33" height="1" fill="#aaaaaa"/>
+  <rect x="39" y="302" width="33" height="1" fill="#aaaaaa"/>
+  <rect x="40" y="283" width="31" height="1" fill="#aaaaaa"/>
+  <rect x="40" y="303" width="31" height="1" fill="#aaaaaa"/>
+  <rect x="40" y="282" width="31" height="1" fill="#aaaaaa"/>
+  <rect x="40" y="304" width="31" height="1" fill="#aaaaaa"/>
+  <rect x="41" y="281" width="29" height="1" fill="#aaaaaa"/>
+  <rect x="41" y="305" width="29" height="1" fill="#aaaaaa"/>
+  <rect x="42" y="280" width="27" height="1" fill="#aaaaaa"/>
+  <rect x="42" y="306" width="27" height="1" fill="#aaaaaa"/>
+  <rect x="43" y="279" width="25" height="1" fill="#aaaaaa"/>
+  <rect x="43" y="307" width="25" height="1" fill="#aaaaaa"/>
+  <rect x="44" y="278" width="23" height="1" fill="#aaaaaa"/>
+  <rect x="44" y="308" width="23" height="1" fill="#aaaaaa"/>
+  <rect x="46" y="277" width="19" height="1" fill="#aaaaaa"/>
+  <rect x="46" y="309" width="19" height="1" fill="#aaaaaa"/>
+  <rect x="48" y="276" width="15" height="1" fill="#aaaaaa"/>
+  <rect x="48" y="310" width="15" height="1" fill="#aaaaaa"/>
+  <rect x="50" y="275" width="11" height="1" fill="#aaaaaa"/>
+  <rect x="50" y="311" width="11" height="1" fill="#aaaaaa"/>
+  <rect x="55" y="274" width="1" height="1" fill="#aaaaaa"/>
+  <rect x="55" y="312" width="1" height="1" fill="#aaaaaa"/>
+  <rect x="33" y="263" width="43" height="23" fill="#00aaaa"/>
+  <line x1="52" y1="258" x2="56" y2="259" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="56" y1="259" x2="75" y2="285" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="52" y1="258" x2="40" y2="267" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="40" y1="267" x2="49" y2="265" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="49" y1="265" x2="51" y2="266" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="33" y1="285" x2="51" y2="266" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <rect x="33" y="285" width="43" height="1" fill="#000000"/>
+  <rect x="36" y="282" width="39" height="3" fill="#5555ff"/>
+  <rect x="35" y="281" width="41" height="1" fill="#000000"/>
+  <rect x="35" y="285" width="41" height="1" fill="#000000"/>
+  <rect x="35" y="282" width="1" height="3" fill="#000000"/>
+  <rect x="75" y="282" width="1" height="3" fill="#000000"/>
+  <rect x="46" y="263" width="13" height="1" fill="#00aa00"/>
+  <rect x="48" y="262" width="10" height="1" fill="#00aa00"/>
+  <rect x="45" y="264" width="15" height="1" fill="#00aa00"/>
+  <rect x="49" y="261" width="8" height="1" fill="#00aa00"/>
+  <rect x="44" y="265" width="3" height="1" fill="#00aa00"/>
+  <rect x="51" y="265" width="9" height="1" fill="#00aa00"/>
+  <rect x="50" y="260" width="7" height="1" fill="#00aa00"/>
+  <rect x="52" y="266" width="9" height="1" fill="#00aa00"/>
+  <rect x="52" y="259" width="3" height="1" fill="#00aa00"/>
+  <rect x="51" y="267" width="11" height="1" fill="#00aa00"/>
+  <rect x="50" y="268" width="13" height="1" fill="#00aa00"/>
+  <rect x="49" y="269" width="14" height="1" fill="#00aa00"/>
+  <rect x="48" y="270" width="16" height="1" fill="#00aa00"/>
+  <rect x="47" y="271" width="18" height="1" fill="#00aa00"/>
+  <rect x="46" y="272" width="19" height="1" fill="#00aa00"/>
+  <rect x="45" y="273" width="21" height="1" fill="#00aa00"/>
+  <rect x="44" y="274" width="23" height="1" fill="#00aa00"/>
+  <rect x="43" y="275" width="25" height="1" fill="#00aa00"/>
+  <rect x="43" y="276" width="25" height="1" fill="#00aa00"/>
+  <rect x="42" y="277" width="27" height="1" fill="#00aa00"/>
+  <rect x="41" y="278" width="29" height="1" fill="#00aa00"/>
+  <rect x="40" y="279" width="31" height="1" fill="#00aa00"/>
+  <rect x="39" y="280" width="32" height="1" fill="#00aa00"/>
+  <line x1="33" y1="285" x2="54" y2="264" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <circle cx="39" cy="268" r="2.0" fill="none" stroke="#ffffff" stroke-width="1"/>
+  <rect x="38" y="268" width="3" height="1" fill="#ffffff"/>
+  <rect x="39" y="267" width="1" height="1" fill="#ffffff"/>
+  <rect x="39" y="269" width="1" height="1" fill="#ffffff"/>
+  <circle cx="39" cy="268" r="3.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="50" cy="292" r="2.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="60" cy="292" r="2.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <rect x="49" y="292" width="3" height="1" fill="#000000"/>
+  <rect x="50" y="291" width="1" height="1" fill="#000000"/>
+  <rect x="50" y="293" width="1" height="1" fill="#000000"/>
+  <rect x="59" y="292" width="3" height="1" fill="#000000"/>
+  <rect x="60" y="291" width="1" height="1" fill="#000000"/>
+  <rect x="60" y="293" width="1" height="1" fill="#000000"/>
+  <circle cx="50" cy="292" r="2.0" fill="none" stroke="#ff5555" stroke-width="1"/>
+  <circle cx="60" cy="292" r="2.0" fill="none" stroke="#ff5555" stroke-width="1"/>
+  <rect x="51" y="291" width="1" height="1" fill="#ffffff"/>
+  <rect x="61" y="291" width="1" height="1" fill="#ffffff"/>
+  <circle cx="54" cy="297" r="1.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <circle cx="56" cy="297" r="1.0" fill="none" stroke="#000000" stroke-width="1"/>
+  <path d="M 64.1,305.2 A 20.0,20.0 0 0,0 46.7,304.8" fill="none" stroke="#000000" stroke-width="1"/>
+  <path d="M 63.6,306.1 A 19.0,19.0 0 0,0 47.1,305.7" fill="none" stroke="#000000" stroke-width="1"/>
+  <line x1="51" y1="285" x2="35" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="59" y1="285" x2="74" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="48" y1="285" x2="37" y2="291" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="61" y1="285" x2="75" y2="291" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="45" y1="285" x2="36" y2="290" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="65" y1="285" x2="76" y2="290" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="42" y1="285" x2="35" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="68" y1="285" x2="73" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="40" y1="285" x2="35" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="70" y1="285" x2="74" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="37" y1="285" x2="34" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="72" y1="285" x2="77" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="35" y1="285" x2="33" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="74" y1="285" x2="77" y2="293" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="35" y1="285" x2="33" y2="302" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="74" y1="285" x2="76" y2="302" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="34" y1="285" x2="32" y2="303" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="75" y1="285" x2="78" y2="303" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="40" y1="285" x2="36" y2="304" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="69" y1="285" x2="74" y2="304" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="38" y1="285" x2="34" y2="306" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="67" y1="285" x2="75" y2="306" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="55" y1="309" x2="53" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="52" y1="308" x2="51" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="57" y1="309" x2="59" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="58" y1="307" x2="55" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="59" y1="308" x2="57" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <rect x="53" y="309" width="1" height="12" fill="#000000"/>
+  <line x1="52" y1="308" x2="55" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="51" y1="309" x2="54" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="49" y1="307" x2="52" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="47" y1="308" x2="51" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="58" y1="300" x2="72" y2="309" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="52" y1="300" x2="38" y2="309" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="57" y1="301" x2="72" y2="311" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="52" y1="301" x2="38" y2="311" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <rect x="55" y="309" width="1" height="12" fill="#000000"/>
+  <line x1="52" y1="310" x2="51" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="57" y1="310" x2="59" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="58" y1="310" x2="59" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="59" y1="310" x2="61" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="52" y1="310" x2="53" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="58" y1="310" x2="57" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="58" y1="310" x2="60" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <rect x="59" y="310" width="1" height="13" fill="#000000"/>
+  <line x1="48" y1="308" x2="49" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="63" y1="308" x2="62" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="46" y1="307" x2="47" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="65" y1="307" x2="64" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="44" y1="306" x2="45" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <rect x="67" y="306" width="1" height="15" fill="#000000"/>
+  <line x1="42" y1="304" x2="43" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="69" y1="304" x2="68" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="40" y1="302" x2="39" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="71" y1="302" x2="69" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="38" y1="290" x2="39" y2="319" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="36" y1="288" x2="40" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="73" y1="290" x2="65" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="75" y1="289" x2="67" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="48" y1="308" x2="53" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="63" y1="308" x2="56" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="46" y1="307" x2="51" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="65" y1="307" x2="60" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="44" y1="306" x2="49" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="67" y1="306" x2="62" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="42" y1="304" x2="48" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="69" y1="304" x2="63" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="40" y1="302" x2="45" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="71" y1="302" x2="64" y2="322" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="38" y1="290" x2="41" y2="319" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="36" y1="288" x2="42" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="73" y1="290" x2="64" y2="320" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <line x1="75" y1="289" x2="65" y2="321" stroke="#000000" stroke-width="1" stroke-linecap="square"/>
+  <text x="112" y="253" font-family="monospace" font-size="16" fill="#ffff55">Scoreboard for </text>
+  <text x="232" y="253" font-family="monospace" font-size="16" fill="#00aa00">Evil Al</text>
+  <text x="288" y="253" font-family="monospace" font-size="16" fill="#ffff55">, Network Narc</text>
+  <text x="128" y="285" font-family="monospace" font-size="16" fill="#00aaaa">Printers unjammed:</text>
+  <text x="344" y="285" font-family="monospace" font-size="16" fill="#ff55ff">0</text>
+  <text x="128" y="301" font-family="monospace" font-size="16" fill="#00aaaa">Computers unlocked:</text>
+  <text x="344" y="301" font-family="monospace" font-size="16" fill="#ff55ff">0</text>
+  <text x="128" y="317" font-family="monospace" font-size="16" fill="#00aaaa">Erasures restored:</text>
+  <text x="344" y="317" font-family="monospace" font-size="16" fill="#ff55ff">0</text>
+  <text x="128" y="333" font-family="monospace" font-size="16" fill="#00aaaa">Hard disks reconstructed:</text>
+  <text x="344" y="333" font-family="monospace" font-size="16" fill="#ff55ff">0</text>
+</svg>

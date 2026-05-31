@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="243" viewBox="428 235 211 243">
+  <title>LAN-LOK: status-panel</title>
+  <rect x="428" y="235" width="211" height="243" fill="#00aaaa"/>
+  <rect x="428" y="235" width="211" height="243" fill="#000000"/>
+  <rect x="430" y="237" width="207" height="1" fill="#ffff55"/>
+  <rect x="430" y="475" width="207" height="1" fill="#ffff55"/>
+  <rect x="430" y="238" width="1" height="237" fill="#ffff55"/>
+  <rect x="636" y="238" width="1" height="237" fill="#ffff55"/>
+  <rect x="430" y="256" width="207" height="1" fill="#ffff55"/>
+  <rect x="433" y="441" width="202" height="1" fill="#ffff55"/>
+  <rect x="433" y="470" width="202" height="1" fill="#ffff55"/>
+  <rect x="433" y="442" width="1" height="28" fill="#ffff55"/>
+  <rect x="634" y="442" width="1" height="28" fill="#ffff55"/>
+  <text x="456" y="253" font-family="monospace" font-size="16" fill="#5555ff">Network Status Board</text>
+  <text x="448" y="285" font-family="monospace" font-size="16" fill="#ffffff">lab:</text>
+  <text x="536" y="285" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="301" font-family="monospace" font-size="16" fill="#ffffff">labstore:</text>
+  <text x="536" y="301" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="317" font-family="monospace" font-size="16" fill="#ffffff">admin:</text>
+  <text x="536" y="317" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="333" font-family="monospace" font-size="16" fill="#ffffff">Susi:</text>
+  <text x="536" y="333" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="349" font-family="monospace" font-size="16" fill="#ffffff">Calvin:</text>
+  <text x="536" y="349" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="365" font-family="monospace" font-size="16" fill="#ffffff">rabbit:</text>
+  <text x="536" y="365" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="381" font-family="monospace" font-size="16" fill="#ffffff">library:</text>
+  <text x="536" y="381" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="397" font-family="monospace" font-size="16" fill="#ffffff">ratt:</text>
+  <text x="536" y="397" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="413" font-family="monospace" font-size="16" fill="#ffffff">Tfive:</text>
+  <text x="536" y="413" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="448" y="429" font-family="monospace" font-size="16" fill="#ffffff">Hobbs:</text>
+  <text x="536" y="429" font-family="monospace" font-size="16" fill="#00aa00">O.K.</text>
+  <text x="440" y="461" font-family="monospace" font-size="16" fill="#ff5555">SKUA's SCORE:</text>
+  <text x="584" y="461" font-family="monospace" font-size="16" fill="#ff55ff">0</text>
+</svg>
