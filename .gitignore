@@ -66,6 +66,9 @@ vcpkg_installed/
 # debug information files
 *.dwo
 
+# game data files
+PLAYERS
+
 # test output & cache
 Testing/
 .cache/
