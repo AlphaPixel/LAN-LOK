@@ -26,7 +26,8 @@ compiles cleanly under [QB64-PE](https://github.com/QB64-Phoenix-Edition/QB64pe/
 
 | File | Description |
 |------|-------------|
-| `lanlokre.bas` | Decompiled BASIC source (QB64-PE compatible) |
+| `lanlokre-pass1.bas` | Decompiled BASIC source (QB64-PE compatible) |
+| `lanlok.bas` | Refined decompilation, produces byte-exact executable |
 | `lanlok.asm` | Ghidra disassembly of the original DOS executable (ground truth) |
 | `LANLOKDS.BIN` | Data segment dump (string/float constants) |
 | `archival/Lanlok.zip` | Original DOS EXE |
@@ -46,3 +47,10 @@ Techniques used:
 - Semantic variable and label renaming with glossary (original DS/CS addresses preserved in comments)
 - Cross-verification of all constants and strings against `LANLOKDS.BIN`
 
+### Building
+
+The LANLOKRE-pass1.bas file is configured for build by QB64 as-is. It should be possible to just load the source file and produce an executable to build.
+
+To reproduce the byte-exact executable, QuickBasic 4.0 is required. Compilation steps are:
+- Run the BASIC compiler, BC.EXE, with the /O option. The source file must be named as lanlok.bas, and object file lanlok.obj, for exactness, since the file/object names are included in the executable.
+- Run the Microsoft Linker, LINK.EXE, with the /EX option, and specify object and executable names when prompted. Link against BCOM40.LIB from the QuickBasic 4.0 distribution.
